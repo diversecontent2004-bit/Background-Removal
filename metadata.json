@@ -1,0 +1,6 @@
+{
+  "name": "مفرّغ الصور | أداة إزالة الخلفية واستخراج العناصر",
+  "description": "أداة احترافية لتفريغ الصور من الخلفية الخضراء واستخراج العناصر كملفات PNG شفافة عالية الدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
